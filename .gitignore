@@ -1,0 +1,314 @@
+# FLYTBASE Drone Security System - Git Ignore File
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+pyenv.cfg
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+*.env
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Log Files
+logs/
+*.log
+*.log.*
+logfile
+logfile.*
+
+# AI Models and Weights (too large for git)
+data/models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.pkl
+*.joblib
+
+# Model Cache
+.cache/
+cache/
+temp/
+tmp/
+*_cache/
+model_cache/
+huggingface_cache/
+
+
+
+# Image Files (processed outputs)
+processed_frames/
+output_images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Dataset Files (too large for git)
+data/datasets/
+data/raw/
+data/processed/
+*.csv
+*.json.gz
+*.parquet
+
+# Vector Indexes and Embeddings
+data/indexes/
+data/embeddings/
+*.faiss
+*.index
+
+# Test Coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+temp_*
+tmp_*
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Build and Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Documentation Build
+docs/_build/
+site/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+Dockerfile.local
+
+# Cloud and Secrets
+.aws/
+.gcp/
+.azure/
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+
+# Monitoring and Metrics
+grafana-data/
+prometheus-data/
+*.metrics
+
+# Backup Files
+backup/
+backups/
+*_backup/
+FLYTBASE_BACKUP/
+*.backup
+
+# Analysis Results (generated files)
+*_analysis_*.json
+*_results_*.json
+*_test_results_*.json
+calibrated_test_results_*.json
+integrated_results_*.json
+detailed_frame_analysis_*.json
+video_analysis_results_*.txt
+
+# Generated Frame Images (processing outputs)
+frame_*.jpg
+frame_*.png
+frame_*_t*.jpg
+frame_*_t*.png
+processed_frame_*.jpg
+processed_frame_*.png
+
+# Configuration Override Files
+config/local/
+config/override/
+settings_local.py
+config_local.py
+
+# Node.js (if frontend is added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+
+# System Files
+*.pid
+*.sock
+*.lock
+
+# Development Database
+dev.db
+development.db
+test.db
+testing.db
+
+# Profiling Data
+.prof
+prof/
+profiling/
+
+# Memory Dumps
+*.dump
+*.hprof
+*.mdmp
+
+# Large File Storage (use git-lfs instead)
+# These should be tracked with git-lfs if needed
+# *.model
+# *.weights
+# *.data
+
+# Experimental and Scratch Files
+experiments/
+scratch/
+playground/
+test_*
+demo_*
+scratch_*
+experimental_*
+
+# Generated Documentation
+api_docs/
+auto_generated/
+
+# Temporary Model Outputs
+generated_models/
+model_outputs/
+inference_results/
+predictions/
+
+# Third-party Downloads
+downloads/
+third_party/
+external/
+
+# Local Configuration
+local_config/
+user_config/
+.local/
+
+# Performance and Benchmark Results
+benchmarks/
+performance_results/
+*.bench
+
+# Security Scans and Reports
+security_reports/
+vulnerability_scans/
+*.security
+
+# Compiled Extensions
+*.so
+*.dylib
+*.dll
+
+# Package Managers
+.pip-cache/
+.wheel-cache/
+
+# Jupyter Lab
+.jupyter/
+.ipython/
+
+# Weights & Biases
+wandb/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# TensorBoard
+runs/
+logs/tensorboard/
+
+# Ray
+/tmp/ray/
+.ray/
